@@ -12,4 +12,4 @@ We're now ready to begin the install. Download [Composer](https://getcomposer.or
 
 Once Composer is installed, we can pull down the customer portal files easily. Run `php composer.phar require sonarsoftware/customer_portal` in your terminal, and Composer will download the customer portal files automatically. We can also use Composer in the future to update to the latest files and keep your installation up to date.
 
-Once Composer has finished downloading the customer portal installer, it's time to begin the install. Run `vendor/sonarsoftware/customer_portal/install.sh` and the portal installer will run through the installation process.
+Once Composer has finished downloading the customer portal installer, it's time to begin the install. Run `chmod +x vendor/sonarsoftware/customer_portal/install.sh` and then `vendor/sonarsoftware/customer_portal/install.sh` and the portal installer will run through the installation process.
