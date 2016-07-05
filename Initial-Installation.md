@@ -1,6 +1,6 @@
 ### Getting Started
 
-First, you'll need a Linux server to run the customer portal on. We currently support Ubuntu 16.04 x64. You can [download Ubuntu here](http://www.ubuntu.com/download/server) or host it online (we recommend [Digital Ocean](https://digitalocean.com)!)
+First, you'll need a Linux server to run the customer portal on. We currently support Ubuntu 16.04 x64. You can [download Ubuntu here](http://www.ubuntu.com/download/server) or host it online (we recommend [Digital Ocean](https://m.do.co/c/84841b1bca8e)!)
 
 Once your server is up and running, perform the following steps to prepare it for install. First, SSH into your new server using an SSH client like [PuTTy](http://www.putty.org/) and then issue the following command as root:
 
