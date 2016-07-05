@@ -4,6 +4,14 @@ Since the customer portal contains a text file with API credentials, it is **abs
 
 ### Best
 
+The best thing to do is to lock down the portal so that only the needed ports are exposed. You should also setup an SSH key for remote access. Let's start by configuring the firewall - we're going to use `ufw` to do this (the Ubuntu firewall.)
+
+First, we want to make sure we allow remote access via SSH from an authorized IP. You should block all SSH access to your portal except from some authorized IP you control. This could be the IP of your office, the IP of a secure VPN, or some other IP that is strictly under your control. To do this, enter `/usr/sbin/ufw allow from 1.2.3.4 to any port 22` where 1.2.3.4 is your authorized IP. This will ensure that only connections from 1.2.3.4 are allowed to SSH into your portal on port 22.
+
+Next, we want to make sure we allow anyone to connect to port 80 or 443, so that your customers can always access the portal. To do this, enter `/usr/sbin/ufw allow 80` and `/usr/sbin/ufw allow 443`. This will allow people to connect to port 80 or 443, regardless of their IP.
+
+Finally, we need to enable the firewall. **Note that once you do this, unless you are connected via SSH from the IP we used in the first rule, you will be disconnected!** To enable the firewall, type `/usr/sbin/ufw enable`. Great! Your server is now significantly more secure than most - only ports 80 and 443 are fully open, and port 22 is closed unless a user is on the authorized IP you specified.
+
 ### Not bad
 
 ### Better than nothing
