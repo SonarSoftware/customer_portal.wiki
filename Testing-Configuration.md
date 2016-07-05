@@ -7,3 +7,5 @@ To test outbound email, type `php /usr/share/portal/artisan sonar:test:smtp emai
 ### Testing PayPal
 
 If you have PayPal enabled, you can test your credentials by running `php /usr/share/portal/artisan sonar:test:paypal`. If the credentials are correct, the message **Credentials tested successfully.** will be returned. If they are not, you will receive an error message.
+
+Once your configuration is working successfully, move on to [linking your portal to your Sonar instance.](https://github.com/SonarSoftware/customer_portal/wiki/Linking-the-portal-to-your-Sonar-instance)
