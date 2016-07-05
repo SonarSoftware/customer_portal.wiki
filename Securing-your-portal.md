@@ -12,6 +12,8 @@ Next, we want to make sure we allow anyone to connect to port 80 or 443, so that
 
 Finally, we need to enable the firewall. **Note that once you do this, unless you are connected via SSH from the IP we used in the first rule, you will be disconnected!** To enable the firewall, type `/usr/sbin/ufw enable`. Great! Your server is now significantly more secure than most - only ports 80 and 443 are fully open, and port 22 is closed unless a user is on the authorized IP you specified.
 
+The next step is to only allow SSH connections from a user with the proper authorized key. [Here's a good tutorial on creating an SSH key](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2). This can be slightly complex, but is a good security measure. If you decide not to use SSH keys, ensure that your SSH password is very strong - even with the firewall in place, you should always use a strong password. You can use something like [KeePass](http://keepass.info/) to generate and store strong, random passwords. **Even with the firewall, make sure you use an SSH key or generate a very strong password!**
+
 ### Not bad
 
 ### Better than nothing
