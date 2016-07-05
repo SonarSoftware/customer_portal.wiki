@@ -1,3 +1,5 @@
+This wiki will guide you through installing and configuring your customer portal. If you are a current Sonar customer, and you need assistance with any part of this process, feel free to contact us at support@sonar.software.
+
 ### Getting Started
 
 1. [Initial installation](https://github.com/SonarSoftware/customer_portal/wiki/Initial-Installation)
