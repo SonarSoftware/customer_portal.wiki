@@ -1,1 +1,9 @@
-test
+The Sonar customer portal is built on top of a variety of pieces of third party software. One piece of software used is a Sonar-produced library called the [Customer Portal Framework](https://github.com/SonarSoftware/customer_portal_framework). This framework exists to allow you to easily build your own customer portal - if you want to build one from scratch, go check it out!
+
+We need to configure this library to connect it to your Sonar instance, so that the portal will function properly. To do this, first type `cp /usr/share/portal/vendor/sonarsoftware/customer_portal_framework/src/.env.example /usr/share/portal/vendor/sonarsoftware/customer_portal_framework/src/.env` and then `nano /usr/share/portal/vendor/sonarsoftware/customer_portal_framework/src/.env`. This file is very much like the .env file we edited earlier in configuration, except there are only three settings here.
+
+1. API_USERNAME - Set this to the username of a user in your Sonar instance with account create, read, and update permissions, and ticket create, read, and update permissions. You should create a new user with only these permissions to use for the portal - **do not use your administrative account!**
+2. API_PASSWORD - This is the password for the user account above.
+3. SONAR_URL - The full URL to your Sonar instance (e.g. https://myisp.sonar.software)
+
+Please note that if you have enabled the application firewall in your Sonar instance, you will need to add the IP address of your customer portal to the firewall allow list or the portal will not be able to connect.
