@@ -27,3 +27,31 @@ This section deals with outbound mail from your customer portal. It is very impo
 6. MAIL_ENCRYPTION - Set this to `tls` to use TLS encryption, if your mail server supports it. Set it to `null` otherwise.
 7. FROM_ADDRESS - The email address to use on outbound emails (e.g. **donotreply@myisp.com**)
 8. FROM_NAME - The name to use on outbound emails (e.g. **My ISP**)
+
+### General Configuration
+
+This section deals with general configuration of the customer portal.
+
+1. ISP_NAME - The name of your ISP. This is shown in the title bar and various other parts of the portal.
+2. DECIMAL_SEPARATOR - Set this to the character you use for separating decimals in your language (do you write 100.01 or 100,01?)
+3. THOUSANDS_SEPARATOR - Set this to the character you use for separating thousands in your language (do you write 1,000 or 1.000?)
+4. CURRENCY_SYMBOL - Set this to your currency symbol (e.g. $)
+
+### PayPal configuration
+
+If you wish to accept PayPal payments through the customer portal, your PayPal API information must be configured here. We will be able to test this later.
+
+1. PAYPAL_ENABLED - Set this to `true` to enable PayPal payments in the portal, or `false` to disable.
+2. PAYPAL_API_CLIENT_ID - If `PAYPAL_ENABLED` is `true`, this must be set to valid, live, REST API credentials. These can be generated at https://developer.paypal.com under 'My Apps and Credentials' by clicking 'Create App'. Be sure to create LIVE credentials and not SANDBOX!
+3. PAYPAL_API_CLIENT_SECRET - If `PAYPAL_ENABLED` is `true`, this must be set to valid, live, REST API credentials. These can be generated at https://developer.paypal.com under 'My Apps and Credentials' by clicking 'Create App'. Be sure to create LIVE credentials and not SANDBOX!
+4. PAYPAL_CURRENCY_CODE - Currency code from https://developer.paypal.com/docs/classic/api/currency_codes/
+
+### Ticketing Configuration
+
+If you wish to allow users to create new public tickets through the portal (as well as view their existing public tickets), then this section must be configured.
+
+1. TICKETING_ENABLED - Set this to `true` if you wish to allow ticketing in the portal, `false` if not.
+2. INBOUND_EMAIL_ACCOUNT_ID - If `TICKETING_ENABLED` is true, you must configure the inbound email account you wish to use in Sonar to create the public ticket. The easiest way to find this ID is to navigate to **System > Ticketing > Inbound Email** in Sonar, and edit the inbound email account you wish to use. The number at the end of the URL is the inbound email account ID (e.g. if your address bar shows https://myisp.sonar.software/system/tickets/inbound_email_accounts/6, then your inbound_email_account_id is 6.)
+3. TICKET_GROUP_ID - The ID of the ticket group you want tickets created in the customer portal to be placed into. Either this or `TICKET_USER_ID` must be set. You can find the ticket group ID in the same way as the inbound email account ID - just edit a ticket group and check the URL.
+4. TICKET_USER_ID - As above, but the responsible user.
+5. TICKET_PRIORITY - A number from 1-4 that specifices the priority of tickets created via the portal. 1 is critical, 2 is high, 3 is medium, and 4 is low.
