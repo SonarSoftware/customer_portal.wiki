@@ -9,3 +9,5 @@ We need to configure this library to connect it to your Sonar instance, so that 
 Once you are done, press `CTRL+X` to exit, answer `y` to save and press enter.
 
 Please note that if you have enabled the application firewall in your Sonar instance, you will need to add the IP address of your customer portal to the firewall allow list or the portal will not be able to connect.
+
+The next step is to setup an [SSL certificate for your portal](https://github.com/SonarSoftware/customer_portal/wiki/Installing-a-custom-SSL-certificate).
