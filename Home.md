@@ -8,3 +8,4 @@
 ### Customizing The Portal
 
 1. [Setting your company logo](https://github.com/SonarSoftware/customer_portal/wiki/Setting-your-company-logo)
+2. [In depth customizations](https://github.com/SonarSoftware/customer_portal/wiki/In-depth-customizations)
