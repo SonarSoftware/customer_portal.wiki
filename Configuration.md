@@ -55,3 +55,9 @@ If you wish to allow users to create new public tickets through the portal (as w
 3. TICKET_GROUP_ID - The ID of the ticket group you want tickets created in the customer portal to be placed into. Either this or `TICKET_USER_ID` must be set. You can find the ticket group ID in the same way as the inbound email account ID - just edit a ticket group and check the URL.
 4. TICKET_USER_ID - As above, but the responsible user.
 5. TICKET_PRIORITY - A number from 1-4 that specifices the priority of tickets created via the portal. 1 is critical, 2 is high, 3 is medium, and 4 is low.
+
+### Data Usage Configuration
+
+If you wish to allow users to view their data usage (and purchase top off services, if applicable) then this section must be configured.
+
+1. DATA_USAGE_ENABLED - If this is `true`, then the data usage section will be enabled. If `false`, it will be disabled.
