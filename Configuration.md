@@ -8,4 +8,7 @@ To edit a value, modify the section after the **=** sign. Any text with a space 
 
 ### Application Configuration
 
-1. APP_ENV
+1. APP_ENV - This is the environment that Laravel (the framework used to build the portal) is running in. Unless you understand the function of this option, leave it as `production`.
+2. APP_DEBUG - As above, this is a Laravel function. Leave it set to `false` unless you know why to change it!
+3. APP_KEY - This is the key used for any encryption in the customer portal. It is automatically set to a random string during portal installation - don't change it.
+4. APP_URL - This must be set to the full URL of your customer portal, including https (e.g. **https://portal.myisp.com**)
