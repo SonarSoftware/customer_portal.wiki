@@ -4,7 +4,7 @@ First, you'll need a Linux server to run the customer portal on. We currently su
 
 Once your server is up and running, perform the following steps to prepare it for install. First, SSH into your new server using an SSH client like [PuTTy](http://www.putty.org/) and then issue the following command as root:
 
-`apt-get -y update && apt-get -y upgrade && apt-get -y install php`
+`apt-get -y update && apt-get -y upgrade && apt-get -y install php && apt-get -y install php-zip`
 
 ### Initial Installation
 
