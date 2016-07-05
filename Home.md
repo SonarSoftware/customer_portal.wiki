@@ -10,6 +10,10 @@
 1. [Setting your company logo](https://github.com/SonarSoftware/customer_portal/wiki/Setting-your-company-logo)
 2. [In depth customizations](https://github.com/SonarSoftware/customer_portal/wiki/In-depth-customizations)
 
+### Upgrading The Portal
+
+1. [Upgrading to the latest version](https://github.com/SonarSoftware/customer_portal/wiki/Upgrading-the-portal)
+
 ### Securing The Portal (Don't skip this step!)
 
 1. [Securing the portal](https://github.com/SonarSoftware/customer_portal/wiki/Securing-your-portal)
