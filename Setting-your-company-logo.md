@@ -7,4 +7,4 @@ To set your logo, remove the existing logo at `/usr/share/portal/public/assets/i
 3. `wget https://PATH_TO_YOUR_LOGO/your_logo.png`
 4. `mv your_logo.png transparent_logo.png`
 
-In steps 3 and 4, replace `PATH_TO_YOUR_LOGO` and `your_logo.png` with the appropriate filenames. You can also upload a file to your server using something like [FileZilla](https://filezilla-project.org/)
+In steps 3 and 4, replace `PATH_TO_YOUR_LOGO` and `your_logo.png` with the appropriate filenames. You can also upload a file to your server using something like [FileZilla](https://filezilla-project.org/).
