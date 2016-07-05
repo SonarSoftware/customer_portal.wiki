@@ -69,3 +69,5 @@ If you wish to allow users to view their data usage (and purchase top off servic
 To exit the file and save it in nano, press `CTRL+X`, answer `y` to save changes, and hit enter to overwrite the `.env` file.
 
 Any time you make a change to this file, it is imperative that you run `php /usr/share/portal/artisan config:cache` - if you do not run this command, any changes you make will not be applied!
+
+We can now move on to [testing our configuration.](https://github.com/SonarSoftware/customer_portal/wiki/Testing-Configuration)
