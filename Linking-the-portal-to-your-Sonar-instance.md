@@ -6,4 +6,6 @@ We need to configure this library to connect it to your Sonar instance, so that 
 2. API_PASSWORD - This is the password for the user account above.
 3. SONAR_URL - The full URL to your Sonar instance (e.g. https://myisp.sonar.software)
 
+Once you are done, press `CTRL+X` to exit, answer `y` to save and press enter.
+
 Please note that if you have enabled the application firewall in your Sonar instance, you will need to add the IP address of your customer portal to the firewall allow list or the portal will not be able to connect.
