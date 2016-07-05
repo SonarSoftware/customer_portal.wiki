@@ -6,6 +6,8 @@ To begin, type `nano /usr/share/portal/.env`. This will open the Sonar customer 
 
 To edit a value, modify the section after the **=** sign. Any text with a space in it must be wrapped in double quotes (**"**). For example, if you want to change the `FROM_NAME` option from *ISP* to *My Awesome ISP*, you would change the line from `FROM_NAME="ISP"` to `FROM_NAME="My Awesome ISP"`. Each option is documented below.
 
+**Any time you make a change to this file, it is imperative that you run `php /usr/share/portal/artisan config:cache` - if you do not run this command, any changes you make will not be applied!**
+
 ### Application Configuration
 
 The top section of the .env file deals with the configuration of the basic application. The portal is built on top of [Laravel](https://laravel.com) and most of these options deal with the Laravel framework. The only one you need to change is **APP_URL**.
@@ -61,3 +63,7 @@ If you wish to allow users to create new public tickets through the portal (as w
 If you wish to allow users to view their data usage (and purchase top off services, if applicable) then this section must be configured.
 
 1. DATA_USAGE_ENABLED - If this is `true`, then the data usage section will be enabled. If `false`, it will be disabled.
+
+### Completing Configuration Changes
+
+Any time you make a change to this file, it is imperative that you run `php /usr/share/portal/artisan config:cache` - if you do not run this command, any changes you make will not be applied!
