@@ -10,4 +10,6 @@ Once you are done, press `CTRL+X` to exit, answer `y` to save and press enter.
 
 Please note that if you have enabled the application firewall in your Sonar instance, you will need to add the IP address of your customer portal to the firewall allow list or the portal will not be able to connect.
 
+Once this is done, log in to your Sonar instance and navigate to System > Configuration > Customer Portal. Input the required information, and enable the customer portal. This will ensure that when billing emails go out, they contain links to the customer portal rather than to the online bill pay system. This will also redirect users attempting to access old online bill pay links to the customer portal.
+
 The next step is to setup an [SSL certificate for your portal](https://github.com/SonarSoftware/customer_portal/wiki/Installing-a-custom-SSL-certificate).
