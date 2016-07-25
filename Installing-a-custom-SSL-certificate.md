@@ -21,3 +21,5 @@ To update the certificate, find the line that starts with **SSLCertificateFile**
 If you have an intermediate/bundle file, remove the **#** from the beginning of the line that starts **#SSLCertificateChainFile** and replace the part that says **sonar.ca-bundle** with your intermediate/bundle cert filename.
 
 Once you have made these changes, press `CTRL+X` to exit, type `y` to save and press enter. We now need to restart Apache - type `sudo service apache2 restart`.
+
+OK, you're almost done! Finish up by (setting a custom logo)[https://github.com/SonarSoftware/customer_portal/wiki/Setting-your-company-logo] and then (securing your portal.)[https://github.com/SonarSoftware/customer_portal/wiki/Securing-your-portal]
