@@ -8,7 +8,7 @@ We need to configure this library to connect it to your Sonar instance, so that 
 
 Once you are done, press `CTRL+X` to exit, answer `y` to save and press enter.
 
-Please note that if you have enabled the application firewall in your Sonar instance, you will need to add the IP address of your customer portal to the firewall allow list or the portal will not be able to connect.
+Please note that if you have enabled the application firewall in your Sonar instance, you will need to add the IP address of your customer portal to the firewall allow list or the portal will not be able to connect. **In fact, this is a great security measure** - if you enable the firewall, and only allow the IP of the customer portal to access your instance (along with your other secure IPs that you use to access the instance) then it is a great additional level of security!
 
 Once this is done, log in to your Sonar instance and navigate to System > Configuration > Customer Portal. Input the required information, and enable the customer portal. This will ensure that when billing emails go out, they contain links to the customer portal rather than to the online bill pay system. This will also redirect users attempting to access old online bill pay links to the customer portal.
 
