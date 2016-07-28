@@ -41,7 +41,7 @@ This section deals with general configuration of the customer portal.
 
 ### PayPal configuration
 
-If you wish to accept PayPal payments through the customer portal, your PayPal API information must be configured here. We will be able to test this later.
+If you wish to accept PayPal payments through the customer portal, your PayPal API information must be configured here. We will be able to test this later. **If you are using PayPal here, you should also enable PayPal in your Sonar instance using exactly the same credentials. If you don't, you will not be able to refund PayPal payments through Sonar!**
 
 1. PAYPAL_ENABLED - Set this to `true` to enable PayPal payments in the portal, or `false` to disable.
 2. PAYPAL_API_CLIENT_ID - If `PAYPAL_ENABLED` is `true`, this must be set to valid, live, REST API credentials. These can be generated at https://developer.paypal.com under 'My Apps and Credentials' by clicking 'Create App'. Be sure to create LIVE credentials and not SANDBOX!
