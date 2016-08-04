@@ -4,7 +4,7 @@ The entirety of the configuration of the customer portal is performed by editing
 
 To begin, type `nano /usr/share/portal/.env`. This will open the Sonar customer portal .env file where all the configuration takes place.
 
-To edit a value, modify the section after the **=** sign. Any text with a space in it must be wrapped in double quotes (**"**). For example, if you want to change the `FROM_NAME` option from *ISP* to *My Awesome ISP*, you would change the line from `FROM_NAME="ISP"` to `FROM_NAME="My Awesome ISP"`. Each option is documented below.
+To edit a value, modify the section after the **=** sign. Any text with a space or any special characters in it must be wrapped in double quotes (**"**). For example, if you want to change the `FROM_NAME` option from *ISP* to *My Awesome ISP*, you would change the line from `FROM_NAME="ISP"` to `FROM_NAME="My Awesome ISP"`. Each option is documented below. It's a good rule of thumb to wrap everything in double quotes if it's a string.
 
 **Any time you make a change to this file, it is imperative that you run `php /usr/share/portal/artisan config:cache` - if you do not run this command, any changes you make will not be applied!**
 
