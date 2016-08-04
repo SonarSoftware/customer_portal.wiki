@@ -8,21 +8,21 @@ If you're hosting this online, it's likely that your server does not have any sw
 
 To setup swap, run the following commands as root (or by putting 'sudo' in front of each command):
 
-/usr/bin/fallocate -l 4G /swapfile where 4G is equal to the size of the swap file in gigabytes.
-/bin/chmod 600 /swapfile
-/sbin/mkswap /swapfile
-/sbin/swapon /swapfile
-echo "/swapfile none swap sw 0 0" >> /etc/fstab
-/sbin/sysctl vm.swappiness=10
-echo "vm.swappiness=10" >> /etc/sysctl.conf
-/sbin/sysctl vm.vfs_cache_pressure=50
-echo "vm.vfs_cache_pressure=50" >> /etc/sysctl.conf
+* `/usr/bin/fallocate -l 4G /swapfile` where 4G is equal to the size of the swap file in gigabytes.
+* `/bin/chmod 600 /swapfile`
+* `/sbin/mkswap /swapfile`
+* `/sbin/swapon /swapfile`
+* `echo "/swapfile none swap sw 0 0" >> /etc/fstab`
+* `/sbin/sysctl vm.swappiness=10`
+* `echo "vm.swappiness=10" >> /etc/sysctl.conf`
+* `/sbin/sysctl vm.vfs_cache_pressure=50`
+* `echo "vm.vfs_cache_pressure=50" >> /etc/sysctl.conf`
+
+### Initial Installation
 
 Once your server is up and running, perform the following steps to prepare it for install. First, SSH into your new server using an SSH client like [PuTTy](http://www.putty.org/) and then issue the following command as root:
 
 `apt-get -y update && apt-get -y upgrade && apt-get -y install php && apt-get -y install php-zip`
-
-### Initial Installation
 
 We're now ready to begin the install. Download [Composer](https://getcomposer.org/download/) - follow the instructions in the section titled **Command-line installation**. All you need to do is copy and paste the commands into your terminal!
 
