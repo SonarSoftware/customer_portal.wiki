@@ -21,6 +21,8 @@ The top section of the .env file deals with the configuration of the basic appli
 
 This section deals with outbound mail from your customer portal. It is very important that this is configured correctly, or users will not be able to create accounts or reset passwords. We will be able to test these settings later.
 
+**If you need an outbound mail service (e.g. you don't have your own SMTP server to use) you should sign up for a reputable one, for example, [Mailgun](https://documentation.mailgun.com/quickstart-sending.html#send-with-smtp-or-api)**. Mailgun will allow you to send 10,000 emails a month for free, which is plenty for most portals. You should not try to use something like a personal GMail account, as you will certainly run into throttling problems over time, and you will be forced to send outbound email from a personal email address.
+
 1. MAIL_DRIVER - Leave this as `smtp` if you plan to use an external SMTP server. Laravel has some [other drivers](https://laravel.com/docs/5.2/mail) but I recommend sticking with SMTP for simplicity.
 2. MAIL_HOST - The hostname or IP address of your SMTP server.
 3. MAIL_PORT - The SMTP port of your mail server.
