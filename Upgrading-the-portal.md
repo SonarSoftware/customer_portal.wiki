@@ -7,3 +7,5 @@ If a new version is downloaded, run `cp -R vendor/sonarsoftware/customer_portal/
 * `php /usr/share/portal/artisan cache:clear` to clear all the cached data
 * `php /usr/share/portal/artisan view:clear` to clear the cached views
 * `php /usr/share/portal/artisan optimize`, `php /usr/share/portal/artisan route:cache` and `php /usr/share/portal/artisan config:cache` to optimize the portal
+
+You can also enable [automatic updates](https://github.com/SonarSoftware/customer_portal/wiki/Automatic-Updates) if you'd prefer.
