@@ -24,7 +24,7 @@ To setup swap, run the following commands as root (or by putting 'sudo' in front
 
 Once your server is up and running, perform the following steps to prepare it for install. First, SSH into your new server using an SSH client like [PuTTy](http://www.putty.org/) and then issue the following command as root:
 
-`apt-get -y update && apt-get -y upgrade && apt-get -y install php && apt-get -y install php-zip`
+`apt-get -y update && apt-get -y upgrade && apt-get -y install php php-zip git`
 
 We're now ready to begin the install. Download [Composer](https://getcomposer.org/download/) - follow the instructions in the section titled **Command-line installation**. All you need to do is copy and paste the commands into your terminal!
 
