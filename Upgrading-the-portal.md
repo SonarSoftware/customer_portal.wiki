@@ -1,8 +1,8 @@
 Upgrading the portal generally requires nothing more than downloading the latest portal files, copying them over the top of your existing files, and running a few commands. 
 
-To check for updates, navigate to the directory you were in when you first downloaded the customer portal installer. Run `php composer.phar update`. If there are any updates, you will be notified that Composer is downloading a newer version.
+To get the latest version of the portal, go to a directory you want to download the files to (for example, your home directory.) You can access your home directory by typing `cd ~`. Download the latest customer portal by typing `wget https://github.com/SonarSoftware/customer_portal/archive/master.zip` and then `unzip master.zip`.
 
-If a new version is downloaded, run `cp -R vendor/sonarsoftware/customer_portal/portal/* /usr/share/portal/`. This will copy the new files over. After copying them, run the following commands:
+Once a new version is downloaded, run `cp -R customer_portal-master/portal/* /usr/share/portal/`. This will copy the new files over. After copying them, run the following commands:
 * `php /usr/share/portal/artisan migrate` to setup any new database changes
 * `php /usr/share/portal/artisan cache:clear` to clear all the cached data
 * `php /usr/share/portal/artisan view:clear` to clear the cached views
