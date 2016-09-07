@@ -16,6 +16,7 @@ This wiki will guide you through installing and configuring your customer portal
 ### Upgrading The Portal
 
 1. [Upgrading to the latest version](https://github.com/SonarSoftware/customer_portal/wiki/Upgrading-the-portal)
+1. [Automatic updates](https://github.com/SonarSoftware/customer_portal/wiki/Automatic-Updates)
 
 ### Securing The Portal (Don't skip this step!)
 
