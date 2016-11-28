@@ -28,6 +28,6 @@ Once your server is up and running, perform the following steps to prepare it fo
 
 We're now ready to begin the install. First, let's pick a place to download the files. Your home directory is fine (you can type `cd ~/` to change to your home directory.) Once you're there, type `wget https://github.com/SonarSoftware/customer_portal/archive/master.zip` and then `unzip master.zip`.
 
-Now it's time to begin the install. Run `chmod +x customer_portal-master/vendor/sonarsoftware/customer_portal/install.sh` and then `customer_portal-master/vendor/sonarsoftware/customer_portal/install.sh` and the portal installer will run through the installation process.
+Now it's time to begin the install. Run `chmod +x customer_portal-master/install.sh` and then `customer_portal-master/install.sh` and the portal installer will run through the installation process.
 
 Once the installation is completed, move on to [configuring your portal.](https://github.com/SonarSoftware/customer_portal/wiki/Configuration)
