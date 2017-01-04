@@ -1,6 +1,33 @@
 The customer portal is only available over SSL (HTTPS) and ships with a self-signed SSL certificate. This will work for testing, but will cause warning messages in customer browsers and should be replaced with a real certificate.
 
-### Generating an SSL certificate
+### Using Let's Encrypt
+
+If you'd like to use [Let's Encrypt](https://letsencrypt.org/) for a free SSL certificate, please follow the instructions below.
+
+First, make sure that you have the appropriate DNS entries in place before you begin the process (CNAME, A, AAAA, whatever is right for your implementation.) These records must exist prior to using Let's Encrypt, or the certificate generation will fail.
+
+Run the following commands to install the necessary tools:
+
+    sudo apt-get update
+    sudo apt-get install python-letsencrypt-apache
+
+Begin the generation of the SSL certificates for your server:
+
+    sudo letsencrypt --apache -d <MY_DOMAIN_HERE>
+
+You'll be asked to enter your e-mail address for key recovery, agree to the ToS, and then probably select the right Apache site configuration to use. If it's still default, select default-000.conf. (You may also get questions about should all traffic be redirected to HTTPS. You can ignore this, as the Sonar customer portal installation already sets this up for you.)
+
+At this point, your site should be secured with an SSL certificate that's valid for 3 months. You'll need to set up automatic renewal:
+
+    sudo crontab -e
+
+(If prompted, select the text editor that you're most familiar with. nano is easiest if you have no specific experience, and it's the default.) 
+
+Enter the following in your crontab file, which will attempt a renewal automatically at 3:18AM (server time) each Monday.
+
+    18 3 * * 1 /usr/bin/letsencrypt renew >> /var/log/le-renew.log
+
+### Using a commercial SSL certificate
 
 If you already have an SSL certificate you wish to use, skip to the next step.
 
