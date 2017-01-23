@@ -66,6 +66,12 @@ If you wish to allow users to view their data usage (and purchase top off servic
 
 1. DATA_USAGE_ENABLED - If this is `true`, then the data usage section will be enabled. If `false`, it will be disabled.
 
+### Contract Configuration
+
+If you utilize the contract signing features of Sonar, and you would like your users to be able to view unsigned contracts, and download signed contracts, from within the customer portal, then this section must be configured.
+
+1. CONTRACTS_ENABLED - If this is `true`, then the contract section will be enabled. This section allows users to sign and download contracts associated with their account.
+
 ### Completing Configuration Changes
 
 To exit the file and save it in nano, press `CTRL+X`, answer `y` to save changes, and hit enter to overwrite the `.env` file.
