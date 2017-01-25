@@ -49,4 +49,4 @@ If you have an intermediate/bundle file, remove the **#** from the beginning of 
 
 Once you have made these changes, press `CTRL+X` to exit, type `y` to save and press enter. We now need to restart Apache - type `sudo service apache2 restart`.
 
-OK, you're almost done! Finish up by [setting a custom logo](https://github.com/SonarSoftware/customer_portal/wiki/Setting-your-company-logo) and then [securing your portal.](https://github.com/SonarSoftware/customer_portal/wiki/Securing-your-portal)
+OK, you're almost done! Finish up by [setting a custom logo](https://github.com/SonarSoftware/customer_portal/wiki/Setting-your-company-logo), [securing your portal](https://github.com/SonarSoftware/customer_portal/wiki/Securing-your-portal), and [setting up automatic updates.](https://github.com/SonarSoftware/customer_portal/wiki/Automatic-Updates)
