@@ -40,6 +40,12 @@ This section deals with general configuration of the customer portal.
 2. DECIMAL_SEPARATOR - Set this to the character you use for separating decimals in your language (do you write 100.01 or 100,01?)
 3. THOUSANDS_SEPARATOR - Set this to the character you use for separating thousands in your language (do you write 1,000 or 1.000?)
 4. CURRENCY_SYMBOL - Set this to your currency symbol (e.g. $)
+5. COUNTRY - Set this to the two character code for your country. E.g. US, CA, GB. You can see a list [here](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2).
+6. STATE - Set this to the two character code for your state if you're in the USA or Canada (e.g. WI, AB) or the full name of your default state/province if you're in any other country.
+
+### Billing configuration
+
+1. SHOW_DETAILED_TRANSACTIONS - Set this to `true` if you'd like to show your customers a detailed transaction list in the portal. If this is `false`, they will only see a list of invoices and credit cards. I recommend setting this to `false` unless you have a good reason to show a detailed transaction list.
 
 ### PayPal configuration
 
