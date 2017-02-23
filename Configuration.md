@@ -42,6 +42,7 @@ This section deals with general configuration of the customer portal.
 4. CURRENCY_SYMBOL - Set this to your currency symbol (e.g. $)
 5. COUNTRY - Set this to the two character code for your country. E.g. US, CA, GB. You can see a list [here](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2).
 6. STATE - Set this to the two character code for your state if you're in the USA or Canada (e.g. WI, AB) or the full name of your default state/province if you're in any other country.
+7. LOGIN_PAGE_MESSAGE - Set this to `null` if you don't want a custom message displayed on the login page. Otherwise, you can set this to a short message you'd like displayed to users on the login page.
 
 ### Billing configuration
 
