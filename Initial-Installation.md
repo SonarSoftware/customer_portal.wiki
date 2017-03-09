@@ -2,6 +2,8 @@
 
 First, you'll need a Linux server to run the customer portal on. We currently support Ubuntu 16.04 x64. You can [download Ubuntu here](http://www.ubuntu.com/download/server) or host it online (we recommend [Digital Ocean](https://m.do.co/c/84841b1bca8e)!)
 
+**If you are installing Ubuntu on a new server, do not select the options to preinstall Apache, a database server, or any other component other than OpenSSH. The predefined configurations for many of these applications conflict with the requirements of the Sonar portal.**
+
 Once the server is up and running, either continue the follow the directions or contact us at support@sonar.software and we'd be happy to configure it for you.
 
 ### A note on hosting
