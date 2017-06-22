@@ -11,6 +11,8 @@ Run the following commands to install the necessary tools:
     sudo apt-get update
     sudo apt-get install python-letsencrypt-apache
 
+You need to enter your hostname into the Apache configuration file for renewal to work correctly. Open the configuration file by typing `nano -w /etc/apache2/sites-enabled/000-default.conf`. You will see a section that begins with `<VirtualHost _default_:443>`. On the next line, enter `ServerAlias portal.example.com` where `portal.example.com` is your customer portal hostname. Press `CTRL+X` to exit, and enter `Y` to save your changes.
+
 Begin the generation of the SSL certificates for your server:
 
     sudo letsencrypt --apache -d <MY_DOMAIN_HERE>
