@@ -9,25 +9,20 @@ First, make sure that you have the appropriate DNS entries in place before you b
 Run the following commands to install the necessary tools:
 
     sudo apt-get update
-    sudo apt-get install python-letsencrypt-apache
+    sudo apt-get install software-properties-common
+    sudo add-apt-repository ppa:certbot/certbot
+    sudo apt-get update
+    sudo apt-get install python-certbot-apache 
 
-You need to enter your hostname into the Apache configuration file for renewal to work correctly. Open the configuration file by typing `nano -w /etc/apache2/sites-enabled/000-default.conf`. You will see a section that begins with `<VirtualHost _default_:443>`. On the next line, enter `ServerAlias portal.example.com` where `portal.example.com` is your customer portal hostname. Press `CTRL+X` to exit, and enter `Y` to save your changes.
+You need to enter your hostname into the Apache configuration file for renewal to work correctly. Open the configuration file by typing `nano -w /etc/apache2/sites-enabled/000-default.conf`. You will see a section that begins with `<VirtualHost _default_:443>`. On the next line, enter `ServerAlias portal.example.com` where `portal.example.com` is your customer portal hostname. Press `CTRL+X` to exit, and enter `Y` to save your changes. Now type `service apache2 reload` to reload it.
 
 Begin the generation of the SSL certificates for your server:
 
-    sudo letsencrypt --apache -d <MY_DOMAIN_HERE>
+    sudo certbot --authenticator webroot --installer apache
 
-You'll be asked to enter your e-mail address for key recovery, agree to the ToS, and then probably select the right Apache site configuration to use. If it's still default, select default-000.conf. (You may also get questions about should all traffic be redirected to HTTPS. You can ignore this, as the Sonar customer portal installation already sets this up for you.)
+You'll be prompted to define which hostname you want to generate a certificate for - the one you entered in the Apache should be the first option. You'll then be asked for the webroot, which is `/usr/share/portal/public`. This should validate, and generate a new certificate for you.
 
-At this point, your site should be secured with an SSL certificate that's valid for 3 months. You'll need to set up automatic renewal:
-
-    sudo crontab -e
-
-(If prompted, select the text editor that you're most familiar with. nano is easiest if you have no specific experience, and it's the default.) 
-
-Enter the following in your crontab file, which will attempt a renewal automatically at 3:18AM (server time) each Monday.
-
-    18 3 * * 1 /usr/bin/letsencrypt renew >> /var/log/le-renew.log
+At this point, your site should be secured with an SSL certificate that's valid for 3 months. The Certbot application will automatically renew it before it expires.
 
 ### Using a commercial SSL certificate
 
