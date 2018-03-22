@@ -47,7 +47,12 @@ This section deals with general configuration of the customer portal.
 ### Billing configuration
 
 1. SHOW_DETAILED_TRANSACTIONS - Set this to `true` if you'd like to show your customers a detailed transaction list in the portal. If this is `false`, they will only see a list of invoices and credit cards. I recommend setting this to `false` unless you have a good reason to show a detailed transaction list.
-2. ENABLE_BANK_PAYMENTS - Set this to `true` if you'd like to allow customers to add and modify eCheck or ACH accounts via the portal, as well as making payments via eCheck or ACH via the portal. **Please note that there is the potential for abuse when this is enabled.** Unlike credit card payments, ACH/eCheck bank account numbers cannot be validated in real time, so even if a customer inserts an invalid bank account number, the transaction will process successfully until the ACH/eCheck batch is processed. Due to this, an unscrupulous customer could make multiple invalid payments to bring their account balance to zero, and you would have to reconcile the bounced transactions once they have been batched.
+2. ENABLE_CREDIT_CARD_PAYMENTS - Set this to `true` if yoou'd like to allow customers to add and modify credit cards via the portal, as well as make payments via credit card.
+3. ENABLE_BANK_PAYMENTS - Set this to `true` if you'd like to allow customers to add and modify eCheck or ACH accounts via the portal, as well as making payments via eCheck or ACH via the portal. **Please note that there is the potential for abuse when this is enabled.** Unlike credit card payments, ACH/eCheck bank account numbers cannot be validated in real time, so even if a customer inserts an invalid bank account number, the transaction will process successfully until the ACH/eCheck batch is processed. Due to this, an unscrupulous customer could make multiple invalid payments to bring their account balance to zero, and you would have to reconcile the bounced transactions once they have been batched.
+4. ENABLE_GOCARDLESS - Set this to `true` to enable [GoCardless](https://gocardless.com) integration. Please see the [Sonar Casts](https://sonar.software/casts) for more details on this integration.
+5. GOCARDLESS_ACCESS_TOKEN - If you're using GoCardless, this is the access token for your account.
+6. GOCARDLESS_ENVIRONMENT - Set this to `live` if your access token is a live token, or `sandbox` if you're testing.
+7. GOCARDLESS_CURRENCY_CODE - Should be set to one of `GBP` for Pounds Sterling, `SEK` for the Swedish Krona, or `EUR` for the Euro.
 
 ### PayPal configuration
 
