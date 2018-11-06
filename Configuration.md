@@ -88,6 +88,10 @@ If you utilize the contract signing features of Sonar, and you would like your u
 
 1. CONTRACTS_ENABLED - If this is `true`, then the contract section will be enabled. This section allows users to sign and download contracts associated with their account.
 
+### Password Strength
+
+You can provide helpful hints about whether or not a password is valid during account creation by setting `PASSWORD_STRENGTH_REQUIRED` to the same value you have set under `System > Configuration > Customer Portal` inside your Sonar instance. This will evaluate passwords in real time during account creation and offer more specific feedback as to how the password can be improved to pass the requirements. This generally only works well below strength 4 - at strength 4, the user will generally need to use a password manager to generate a password that will pass the requirements.
+
 ### Completing Configuration Changes
 
 To exit the file and save it in nano, press `CTRL+X`, answer `y` to save changes, and hit enter to overwrite the `.env` file.
